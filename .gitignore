@@ -1,0 +1,19 @@
+# Data (download from Kaggle, do not commit)
+data/
+preprocessing_data_lite/
+preprocessing_data_full/
+models_lite/
+models_full/
+output/
+results_lite/
+results_full/
+submission_lite/
+submission_full/
+*.nc
+*.parquet
+*.zarr
+*.ckpt
+__pycache__/
+.venv/
+*.log
+logs_*.txt
